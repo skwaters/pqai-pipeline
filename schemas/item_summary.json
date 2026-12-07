@@ -1,0 +1,16 @@
+{
+    "title": "string",
+    "source": "string",
+    "date": "string",
+    "summary": "string",
+    "relevance_score": "integer (1-10)",
+    "key_claims": [
+        "string"
+    ],
+    "tags": [
+        "string"
+    ],
+    "open_questions": [
+        "string"
+    ]
+}

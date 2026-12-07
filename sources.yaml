@@ -1,0 +1,158 @@
+# Sources we actively monitor for PQAI
+# Edit this when you want to add or remove feeds
+
+sources:
+  - name: ethereum-foundation-pq
+    type: web
+    url: https://pq.ethereum.org/
+    notes: Official PQ overview
+
+  - name: leanethereum-github
+    type: github
+    url: https://github.com/leanEthereum
+    notes: leanVM, leanSig, related repos
+
+  - name: ethresear-ch
+    type: web
+    url: https://ethresear.ch/
+    notes: Search for PQAI, leanSPHINCS, bunker, etc.
+
+  - name: bicro_
+    type: x
+    url: https://x.com/bicro_
+    notes: X account @bicro_
+
+  - name: decentrek
+    type: x
+    url: https://x.com/decentrek
+    notes: X account @decentrek
+
+  - name: SEAL_911
+    type: x
+    url: https://x.com/SEAL_911
+    notes: X account @SEAL_911
+
+  - name: casparschwa
+    type: x
+    url: https://x.com/casparschwa
+    notes: X account @casparschwa
+
+  - name: joshrudolf
+    type: x
+    url: https://x.com/joshrudolf
+    notes: X account @joshrudolf
+
+  - name: ethlabs_org
+    type: x
+    url: https://x.com/ethlabs_org
+    notes: X account @ethlabs_org
+
+  - name: ncsgy
+    type: x
+    url: https://x.com/ncsgy
+    notes: X account @ncsgy
+
+  - name: EntEthAlliance
+    type: x
+    url: https://x.com/EntEthAlliance
+    notes: X account @EntEthAlliance
+
+  - name: ethereuminsti
+    type: x
+    url: https://x.com/ethereuminsti
+    notes: X account @ethereuminsti
+
+  - name: eth_systems
+    type: x
+    url: https://x.com/eth_systems
+    notes: X account @eth_systems
+
+  - name: binji_x
+    type: x
+    url: https://x.com/binji_x
+    notes: X account @binji_x
+
+  - name: rsquare
+    type: x
+    url: https://x.com/rsquare
+    notes: X account @rsquare
+
+  - name: SafeLabs_
+    type: x
+    url: https://x.com/SafeLabs_
+    notes: X account @SafeLabs_
+
+  - name: joechalom
+    type: x
+    url: https://x.com/joechalom
+    notes: X account @joechalom
+
+  - name: ethcforg
+    type: x
+    url: https://x.com/ethcforg
+    notes: X account @ethcforg
+
+  - name: Sharplink
+    type: x
+    url: https://x.com/Sharplink
+    notes: X account @Sharplink
+
+  - name: VitalikButerin
+    type: x
+    url: https://x.com/VitalikButerin
+    notes: X account @VitalikButerin
+
+  - name: jessepollak
+    type: x
+    url: https://x.com/jessepollak
+    notes: X account @jessepollak
+
+  - name: Consensys
+    type: x
+    url: https://x.com/Consensys
+    notes: X account @Consensys
+
+  - name: ethereumJoseph
+    type: x
+    url: https://x.com/ethereumJoseph
+    notes: X account @ethereumJoseph
+
+  - name: Ethprofit
+    type: x
+    url: https://x.com/Ethprofit
+    notes: X account @Ethprofit
+
+  - name: drakefjustin
+    type: x
+    url: https://x.com/drakefjustin
+    notes: X account @drakefjustin
+
+  - name: ethereumfndn
+    type: x
+    url: https://x.com/ethereumfndn
+    notes: X account @ethereumfndn
+
+  - name: VivekVentures
+    type: x
+    url: https://x.com/VivekVentures
+    notes: X account @VivekVentures
+
+  - name: Etherealize_io
+    type: x
+    url: https://x.com/Etherealize_io
+    notes: X account @Etherealize_io
+
+  - name: TrustlessState
+    type: x
+    url: https://x.com/TrustlessState
+    notes: X account @TrustlessState
+
+  - name: Bankless
+    type: x
+    url: https://x.com/Bankless
+    notes: X account @Bankless
+
+  - name: RyanSAdams
+    type: x
+    url: https://x.com/RyanSAdams
+    notes: X account @RyanSAdams
