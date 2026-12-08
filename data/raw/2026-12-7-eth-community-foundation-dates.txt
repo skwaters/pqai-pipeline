@@ -1,0 +1,11 @@
+source: https://x.com/ethcforg/status/2129993254703940095
+date: 2026-12-07
+fetched: 2026-12-08
+
+content:
+Here’s what we’re watching on Ethereum’s PQAI roadmap over the next few weeks.
+Dec 8 · Ethereum plans to test quantum-resistant signatures with 65,536 validators, up from 10,000. The signatures are larger. Can validators still get their votes across the network on time?
+Wallet teams meet that day too. They’ll discuss how you could retire your old key, switch to a quantum-resistant one and keep the Ethereum address you already use.
+Dec 10 · Watch for a decision on letting validators register new keys early. That would let them prove which key is theirs while today’s cryptography is still trusted.
+Dec 17 · Developers aim to settle which wallet upgrades go into Hegotá, including how existing accounts could switch to the new signatures.
+January · The Ethereum Foundation plans to review the roadmap. Its goal is post-quantum security by the end of 2027. We’re watching for two dates in particular. When can validators use the new signatures on mainnet, and when can you use one to send ETH?

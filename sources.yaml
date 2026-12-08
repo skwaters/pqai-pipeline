@@ -156,3 +156,18 @@ sources:
     type: x
     url: https://x.com/RyanSAdams
     notes: X account @RyanSAdams
+
+  - name: StefanDGeorge
+    type: x
+    url: https://x.com/StefanDGeorge
+    notes: X account @StefanDGeorge
+
+  - name: web3_data
+    type: x
+    url: https://x.com/web3_data
+    notes: X account @web3_data
+
+  - name: OpenZeppelin
+    type: x
+    url: https://x.com/OpenZeppelin
+    notes: X account @OpenZeppelin

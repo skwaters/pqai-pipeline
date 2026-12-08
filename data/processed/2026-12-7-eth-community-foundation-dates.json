@@ -1,0 +1,30 @@
+{
+    "title": "Ethereum PQAI roadmap watchpoints: Dec 8–Jan",
+    "source": "https://x.com/ethcforg/status/2129993254703940095",
+    "date": "2026-12-07",
+    "summary": "Ethereum Community Foundation outlines near-term PQAI milestones: a Dec 8 large-scale quantum-resistant signature test (65,536 validators, up from 10,000) plus wallet discussions on retiring old keys while keeping the same address; a Dec 10 decision on early validator key registration; Dec 17 Hegotá wallet-upgrade scope including account signature migration; and a January EF roadmap review aimed at post-quantum security by end of 2027.",
+    "relevance_score": 9,
+    "key_claims": [
+        "Dec 8: Ethereum plans to test quantum-resistant signatures with 65,536 validators, up from 10,000, with concern that larger signatures may affect vote propagation timing.",
+        "Dec 8: Wallet teams will discuss retiring an old key, switching to a quantum-resistant key, and keeping the existing Ethereum address.",
+        "Dec 10: A decision is expected on letting validators register new keys early to prove key ownership while current cryptography remains trusted.",
+        "Dec 17: Developers aim to settle which wallet upgrades go into Hegotá, including how existing accounts could switch to the new signatures.",
+        "January: The Ethereum Foundation plans to review the roadmap with a goal of post-quantum security by the end of 2027, watching for mainnet validator and user-send dates."
+    ],
+    "tags": [
+        "pqai",
+        "quantum-resistant-signatures",
+        "account-migration",
+        "validators",
+        "wallets",
+        "hegota",
+        "ethereum-foundation"
+    ],
+    "open_questions": [
+        "Can validators still propagate votes on time with larger quantum-resistant signatures at 65,536-validator scale?",
+        "Will early validator key registration be approved on Dec 10?",
+        "Which wallet upgrades, and which account migration path, will be included in Hegotá?",
+        "When can validators use the new signatures on mainnet?",
+        "When can users send ETH with a quantum-resistant signature?"
+    ]
+}
