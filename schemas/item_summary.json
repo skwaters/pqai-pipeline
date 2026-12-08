@@ -1,16 +1,65 @@
 {
-    "title": "string",
-    "source": "string",
-    "date": "string",
-    "summary": "string",
-    "relevance_score": "integer (1-10)",
-    "key_claims": [
-        "string"
-    ],
-    "tags": [
-        "string"
-    ],
-    "open_questions": [
-        "string"
-    ]
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pqai-pipeline.local/schemas/item_summary.json",
+  "title": "PQAI item summary",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "source",
+    "date",
+    "summary",
+    "relevance_score",
+    "key_claims",
+    "tags",
+    "open_questions"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "date": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Item date, preferably YYYY-MM-DD"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "relevance_score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "key_claims": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    }
+  }
 }
