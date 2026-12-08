@@ -4,23 +4,24 @@
 from __future__ import annotations
 
 import sys
+from pathlib import Path
 
 import yaml
-
 from _paths import DIGESTS_DIR, PROCESSED_DIR, RAW_DIR, SOURCES
 from list_pending import pending_raw_stems
 
 
-def count_sources() -> int:
-    if not SOURCES.is_file():
+def count_sources(sources_path: Path | None = None) -> int:
+    path = sources_path or SOURCES
+    if not path.is_file():
         return 0
-    with SOURCES.open(encoding="utf-8") as f:
+    with path.open(encoding="utf-8") as f:
         data = yaml.safe_load(f) or {}
     sources = data.get("sources", [])
     return len(sources) if isinstance(sources, list) else 0
 
 
-def count_files(directory, pattern: str) -> int:
+def count_files(directory: Path, pattern: str) -> int:
     if not directory.is_dir():
         return 0
     return len(

@@ -1,0 +1,10 @@
+{
+  "title": "Bad score fixture",
+  "source": "https://example.com/test",
+  "date": "2026-12-08",
+  "summary": "Intentionally invalid relevance_score for schema tests.",
+  "relevance_score": 99,
+  "key_claims": ["claim"],
+  "tags": ["test"],
+  "open_questions": ["question"]
+}

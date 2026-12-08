@@ -27,11 +27,14 @@ Configuration stays separate from data, prompts stay separate from code, and raw
 make install
 make status
 make validate
+make test
 make pending
 make prepare RAW=2026-12-7-eth-community-foundation-dates.txt
 ```
 
 `make install` creates `.venv/` and installs dependencies there (required on modern macOS Python).
+
+Unit tests cover schema validation, pending-item detection, prompt packaging, status helpers, and the LLM stub.
 
 ### Manual processing loop
 
@@ -48,5 +51,5 @@ Live LLM API calls are deferred. `scripts/llm_summarize.py` is an explicit stub 
 - Sources configured (web + X accounts)
 - First raw → processed → digest loop complete: see `digests/2026-12-08.md`
 - Processed outputs validated via JSON Schema + `make validate`
-- CI runs validation on push/PR
+- Unit tests via `make test`; CI runs validate + test on push/PR
 - Live ingestion and provider-backed summarization not wired yet

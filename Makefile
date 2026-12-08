@@ -3,7 +3,7 @@ VENV ?= .venv
 VENV_PYTHON := $(VENV)/bin/python
 SCRIPTS := scripts
 
-.PHONY: validate pending prepare status install
+.PHONY: validate pending prepare status install test
 
 install:
 	$(PYTHON) -m venv $(VENV)
@@ -26,3 +26,6 @@ prepare:
 
 status:
 	$(PYTHON) $(SCRIPTS)/pipeline_status.py
+
+test:
+	$(PYTHON) -m pytest -q

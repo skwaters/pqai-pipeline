@@ -7,9 +7,8 @@ import json
 import sys
 from pathlib import Path
 
-from jsonschema import Draft202012Validator
-
 from _paths import ITEM_SUMMARY_SCHEMA, PROCESSED_DIR
+from jsonschema import Draft202012Validator
 
 
 def load_schema() -> dict:
